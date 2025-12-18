@@ -17,7 +17,7 @@ export default function Page() {
           </h1>
 
           <p className="text-xl text-slate-300 max-w-2xl">
-            Electronics & IT engineering student, curious about modern
+            Electronic & IT engineering student, curious about modern
             technologies and passionate about building clean, efficient
             web experiences.
           </p>
